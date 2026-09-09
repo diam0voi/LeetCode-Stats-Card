@@ -13,13 +13,13 @@
     "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.10.3",
         "@cloudflare/workers-types": "^4.20251014.0",
-        "esbuild": "^0.25.11",
+        "esbuild": "^0.28.1",
         "typescript": "^5.9.3",
-        "vitest": "3.2.4",
-        "wrangler": "^4.45.3"
+        "vitest": "4.1.11",
+        "wrangler": "^4.130.0"
     },
     "dependencies": {
-        "hono": "^4.10.4",
+        "hono": "^4.13.5",
         "leetcode-card": "workspace:*"
     }
 }
